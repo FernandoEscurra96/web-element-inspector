@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WebElementInspector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>WebElementInspector</h1>
+      <p class="sub">Genera CSS/XPath para Selenium</p>
+    </header>
+
+    <section class="controls">
+      <button id="startBtn">Iniciar inspección</button>
+      <button id="stopBtn" class="secondary">Detener</button>
+    </section>
+
+    <section class="options">
+      <label><input type="checkbox" id="preferData" checked> Preferir atributos <code>data-*</code></label>
+      <label><input type="checkbox" id="preferAria" checked> Considerar <code>aria-*</code> / <code>role</code></label>
+      <label><input type="checkbox" id="useNth"> Usar <code>:nth-of-type</code> cuando sea necesario</label>
+    </section>
+
+    <section class="output">
+      <div class="row">
+        <span class="label">Etiqueta:</span>
+        <span id="elTag">—</span>
+      </div>
+      <div class="row">
+        <span class="label">Texto:</span>
+        <span id="elText">—</span>
+      </div>
+      <div class="row">
+        <span class="label">CSS:</span>
+        <textarea id="cssOut" readonly></textarea>
+        <button data-copy="#cssOut">Copiar CSS</button>
+      </div>
+      <div class="row">
+        <span class="label">XPath:</span>
+        <textarea id="xpathOut" readonly></textarea>
+        <button data-copy="#xpathOut">Copiar XPath</button>
+      </div>
+    </section>
+
+    <footer>
+      <small>Tip: Clic en cualquier elemento para capturarlo. Doble clic para fijarlo.
+      </small>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

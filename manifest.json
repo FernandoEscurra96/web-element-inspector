@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "WebElementInspector",
+  "version": "1.0.0",
+  "description": "Selecciona elementos en páginas web y genera selectores CSS y XPath para Selenium.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["activeTab", "scripting", "clipboardWrite", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "WebElementInspector",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

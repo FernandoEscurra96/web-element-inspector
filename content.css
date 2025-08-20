@@ -1,0 +1,21 @@
+/* Overlay de resaltado */
+#wei-hover-box, #wei-fixed-box {
+  position: absolute;
+  pointer-events: none;
+  border: 2px solid #ff9800;
+  background: rgba(255, 152, 0, 0.12);
+  z-index: 2147483647;
+}
+#wei-fixed-box { border-color: #4caf50; background: rgba(76, 175, 80, 0.12); }
+
+#wei-tip {
+  position: fixed;
+  pointer-events: none;
+  z-index: 2147483647;
+  padding: 4px 6px;
+  font: 12px/1.2 ui-sans-serif, system-ui, Arial, sans-serif;
+  background: #111;
+  color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.25);
+}
